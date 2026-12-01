@@ -12,14 +12,10 @@ Cybercity Racing Game is a simple 2D car racing game developed using Python and 
 - Python 3
 - Pygame
 - Visual Studio Code
-
+## Preview
 <img width="1321" height="704" alt="ss2" src="https://github.com/user-attachments/assets/8a32870d-f245-4180-b0e3-8bd92c67445b" />
 <img width="1166" height="705" alt="ss1" src="https://github.com/user-attachments/assets/3a5a643d-a9b8-407a-9436-e104cfa0792f" />
 
-
-
-
-![screenshot](ss2.png)!
 ## Installation
 
 First, install Python.
